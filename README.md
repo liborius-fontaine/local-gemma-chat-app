@@ -104,7 +104,7 @@ This terminal interaction is useful for testing the model. The Gradio applicatio
 ### 5. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/local-gemma-chat-app.git
+git clone https://github.com/liborius-fontaine/local-gemma-chat-app.git
 cd local-gemma-chat-app
 ```
 
