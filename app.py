@@ -61,10 +61,10 @@ def chat(message, history):
 def build_demo():
     css = """
     .gradio-container {
-        height: 100vh !important; 
+        height: 100vh !important;
     }
     """
-    
+
     # Inject the CSS into the Blocks context
     with gr.Blocks(fill_height=True, css=css) as demo:
         kwargs = dict(
@@ -77,7 +77,7 @@ def build_demo():
             gr.ChatInterface(type="messages", **kwargs)
         except TypeError:
             gr.ChatInterface(**kwargs)
-            
+
     return demo
 
 
