@@ -108,7 +108,6 @@ git clone https://github.com/liborius-fontaine/local-gemma-chat-app.git
 cd local-gemma-chat-app
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username.
 
 ### 6. Install Python and create a virtual environment
 
